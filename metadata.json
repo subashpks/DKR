@@ -1,0 +1,7 @@
+{
+  "name": "Academic & Admin Command Center - NIT Srinagar",
+  "description": "A comprehensive task management and tracking system designed for Assistant Professors to manage research, academics, and administrative logistics with student geolocation tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
